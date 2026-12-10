@@ -1,0 +1,26 @@
+{
+  "name": "shopify-order-integration-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Middleware that receives Shopify orders via webhook, enriches them with ERP data, and writes results back via metafields.",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/app.test.ts",
+    "webhook:simulate": "tsx src/cli/simulateWebhook.ts",
+    "shopify:token": "tsx src/cli/shopifyToken.ts",
+    "shopify:shop-info": "tsx src/cli/shopifyShopInfo.ts"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {}
+}

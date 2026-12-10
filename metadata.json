@@ -1,0 +1,5 @@
+{
+  "name": "Order & Inventory Integration Hub",
+  "description": "Middleware that receives Shopify orders via webhook, enriches them with ERP data, and writes the results back via metafields.",
+  "requestFramePermissions": []
+}
